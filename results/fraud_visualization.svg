@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1000">
+<rect width="100%" height="100%" fill="#101827"/>
+<text x="550" y="45" text-anchor="middle" fill="white" font-size="27" font-weight="bold">FINANCIAL FRAUD ANALYTICS DASHBOARD</text>
+<rect x="25" y="80" width="245" height="110" rx="10" fill="#243247"/>
+<text x="147" y="120" text-anchor="middle" fill="#9fb3c8" font-size="14">TOTAL TRANSACTIONS</text>
+<text x="147" y="160" text-anchor="middle" fill="white" font-size="23" font-weight="bold">24386900</text>
+<rect x="295" y="80" width="245" height="110" rx="10" fill="#243247"/>
+<text x="417" y="120" text-anchor="middle" fill="#9fb3c8" font-size="14">FRAUDULENT</text>
+<text x="417" y="160" text-anchor="middle" fill="white" font-size="23" font-weight="bold">29757</text>
+<rect x="565" y="80" width="245" height="110" rx="10" fill="#243247"/>
+<text x="687" y="120" text-anchor="middle" fill="#9fb3c8" font-size="14">LEGITIMATE</text>
+<text x="687" y="160" text-anchor="middle" fill="white" font-size="23" font-weight="bold">24357143</text>
+<rect x="835" y="80" width="245" height="110" rx="10" fill="#243247"/>
+<text x="957" y="120" text-anchor="middle" fill="#9fb3c8" font-size="14">FRAUD RATE</text>
+<text x="957" y="160" text-anchor="middle" fill="white" font-size="23" font-weight="bold">0.122%</text>
+<text x="60" y="250" fill="white" font-size="21" font-weight="bold">FRAUD BY YEAR</text>
+<text x="60" y="295" fill="white" font-size="13">1996</text>
+<rect x="160" y="280" width="2.00" height="18" rx="3" fill="#20c997"/>
+<text x="172" y="294" fill="white" font-size="12">10</text>
+<text x="60" y="320" fill="white" font-size="13">1997</text>
+<rect x="160" y="305" width="2.92" height="18" rx="3" fill="#20c997"/>
+<text x="172.92046936114733" y="319" fill="white" font-size="12">32</text>
+<text x="60" y="345" fill="white" font-size="13">1998</text>
+<rect x="160" y="330" width="2.92" height="18" rx="3" fill="#20c997"/>
+<text x="172.92046936114733" y="344" fill="white" font-size="12">32</text>
+<text x="60" y="370" fill="white" font-size="13">1999</text>
+<rect x="160" y="355" width="2.19" height="18" rx="3" fill="#20c997"/>
+<text x="172.1903520208605" y="369" fill="white" font-size="12">24</text>
+<text x="60" y="395" fill="white" font-size="13">2000</text>
+<rect x="160" y="380" width="15.61" height="18" rx="3" fill="#20c997"/>
+<text x="185.60625814863104" y="394" fill="white" font-size="12">171</text>
+<text x="60" y="420" fill="white" font-size="13">2001</text>
+<rect x="160" y="405" width="32.31" height="18" rx="3" fill="#20c997"/>
+<text x="202.30769230769232" y="419" fill="white" font-size="12">354</text>
+<text x="60" y="445" fill="white" font-size="13">2002</text>
+<rect x="160" y="430" width="12.69" height="18" rx="3" fill="#20c997"/>
+<text x="182.68578878748372" y="444" fill="white" font-size="12">139</text>
+<text x="60" y="470" fill="white" font-size="13">2003</text>
+<rect x="160" y="455" width="28.38" height="18" rx="3" fill="#20c997"/>
+<text x="198.38331160365058" y="469" fill="white" font-size="12">311</text>
+<text x="60" y="495" fill="white" font-size="13">2004</text>
+<rect x="160" y="480" width="56.58" height="18" rx="3" fill="#20c997"/>
+<text x="226.58409387222946" y="494" fill="white" font-size="12">620</text>
+<text x="60" y="520" fill="white" font-size="13">2005</text>
+<rect x="160" y="505" width="20.90" height="18" rx="3" fill="#20c997"/>
+<text x="190.89960886571055" y="519" fill="white" font-size="12">229</text>
+<text x="60" y="545" fill="white" font-size="13">2006</text>
+<rect x="160" y="530" width="102.03" height="18" rx="3" fill="#20c997"/>
+<text x="272.03389830508473" y="544" fill="white" font-size="12">1118</text>
+<text x="60" y="570" fill="white" font-size="13">2007</text>
+<rect x="160" y="555" width="171.67" height="18" rx="3" fill="#20c997"/>
+<text x="341.6688396349413" y="569" fill="white" font-size="12">1881</text>
+<text x="60" y="595" fill="white" font-size="13">2008</text>
+<rect x="160" y="580" width="338.59" height="18" rx="3" fill="#20c997"/>
+<text x="508.5919165580182" y="594" fill="white" font-size="12">3710</text>
+<text x="60" y="620" fill="white" font-size="13">2009</text>
+<rect x="160" y="605" width="104.04" height="18" rx="3" fill="#20c997"/>
+<text x="274.0417209908735" y="619" fill="white" font-size="12">1140</text>
+<text x="60" y="645" fill="white" font-size="13">2010</text>
+<rect x="160" y="630" width="350.00" height="18" rx="3" fill="#20c997"/>
+<text x="520.0" y="644" fill="white" font-size="12">3835</text>
+<text x="60" y="670" fill="white" font-size="13">2011</text>
+<rect x="160" y="655" width="5.02" height="18" rx="3" fill="#20c997"/>
+<text x="175.01955671447197" y="669" fill="white" font-size="12">55</text>
+<text x="60" y="695" fill="white" font-size="13">2012</text>
+<rect x="160" y="680" width="121.66" height="18" rx="3" fill="#20c997"/>
+<text x="291.65580182529334" y="694" fill="white" font-size="12">1333</text>
+<text x="60" y="720" fill="white" font-size="13">2013</text>
+<rect x="160" y="705" width="184.17" height="18" rx="3" fill="#20c997"/>
+<text x="354.17209908735333" y="719" fill="white" font-size="12">2018</text>
+<text x="60" y="745" fill="white" font-size="13">2014</text>
+<rect x="160" y="730" width="96.01" height="18" rx="3" fill="#20c997"/>
+<text x="266.0104302477184" y="744" fill="white" font-size="12">1052</text>
+<text x="60" y="770" fill="white" font-size="13">2015</text>
+<rect x="160" y="755" width="299.44" height="18" rx="3" fill="#20c997"/>
+<text x="469.4393741851369" y="769" fill="white" font-size="12">3281</text>
+<text x="60" y="795" fill="white" font-size="13">2016</text>
+<rect x="160" y="780" width="326.64" height="18" rx="3" fill="#20c997"/>
+<text x="496.6362451108214" y="794" fill="white" font-size="12">3579</text>
+<text x="60" y="820" fill="white" font-size="13">2017</text>
+<rect x="160" y="805" width="23.27" height="18" rx="3" fill="#20c997"/>
+<text x="193.27249022164276" y="819" fill="white" font-size="12">255</text>
+<text x="60" y="845" fill="white" font-size="13">2018</text>
+<rect x="160" y="830" width="227.34" height="18" rx="3" fill="#20c997"/>
+<text x="397.34028683181225" y="844" fill="white" font-size="12">2491</text>
+<text x="60" y="870" fill="white" font-size="13">2019</text>
+<rect x="160" y="855" width="190.47" height="18" rx="3" fill="#20c997"/>
+<text x="360.4693611473273" y="869" fill="white" font-size="12">2087</text>
+<text x="580" y="250" fill="white" font-size="21" font-weight="bold">FRAUD BY MONTH</text>
+<text x="580" y="295" fill="white" font-size="13">1</text>
+<rect x="680" y="280" width="295.89" height="18" rx="3" fill="#20c997"/>
+<text x="985.8868894601542" y="294" fill="white" font-size="12">2302</text>
+<text x="580" y="320" fill="white" font-size="13">2</text>
+<rect x="680" y="305" width="298.20" height="18" rx="3" fill="#20c997"/>
+<text x="988.2005141388174" y="319" fill="white" font-size="12">2320</text>
+<text x="580" y="345" fill="white" font-size="13">3</text>
+<rect x="680" y="330" width="335.22" height="18" rx="3" fill="#20c997"/>
+<text x="1025.2185089974294" y="344" fill="white" font-size="12">2608</text>
+<text x="580" y="370" fill="white" font-size="13">4</text>
+<rect x="680" y="355" width="312.34" height="18" rx="3" fill="#20c997"/>
+<text x="1002.3393316195372" y="369" fill="white" font-size="12">2430</text>
+<text x="580" y="395" fill="white" font-size="13">5</text>
+<rect x="680" y="380" width="318.89" height="18" rx="3" fill="#20c997"/>
+<text x="1008.8946015424165" y="394" fill="white" font-size="12">2481</text>
+<text x="580" y="420" fill="white" font-size="13">6</text>
+<rect x="680" y="405" width="278.41" height="18" rx="3" fill="#20c997"/>
+<text x="968.4061696658098" y="419" fill="white" font-size="12">2166</text>
+<text x="580" y="445" fill="white" font-size="13">7</text>
+<rect x="680" y="430" width="299.74" height="18" rx="3" fill="#20c997"/>
+<text x="989.7429305912597" y="444" fill="white" font-size="12">2332</text>
+<text x="580" y="470" fill="white" font-size="13">8</text>
+<rect x="680" y="455" width="349.74" height="18" rx="3" fill="#20c997"/>
+<text x="1039.7429305912597" y="469" fill="white" font-size="12">2721</text>
+<text x="580" y="495" fill="white" font-size="13">9</text>
+<rect x="680" y="480" width="305.01" height="18" rx="3" fill="#20c997"/>
+<text x="995.012853470437" y="494" fill="white" font-size="12">2373</text>
+<text x="580" y="520" fill="white" font-size="13">10</text>
+<rect x="680" y="505" width="342.67" height="18" rx="3" fill="#20c997"/>
+<text x="1032.6735218508998" y="519" fill="white" font-size="12">2666</text>
+<text x="580" y="545" fill="white" font-size="13">11</text>
+<rect x="680" y="530" width="338.69" height="18" rx="3" fill="#20c997"/>
+<text x="1028.688946015424" y="544" fill="white" font-size="12">2635</text>
+<text x="580" y="570" fill="white" font-size="13">12</text>
+<rect x="680" y="555" width="350.00" height="18" rx="3" fill="#20c997"/>
+<text x="1040.0" y="569" fill="white" font-size="12">2723</text>
+</svg>
